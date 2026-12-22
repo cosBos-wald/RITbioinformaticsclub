@@ -827,3 +827,155 @@ footer {
     height: 100vh;
   }
 }
+
+/*---------------------------------------
+  Events: semester tabs
+-----------------------------------------*/
+#events .meeting-time {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.semester-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.semester-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.semester-tabs > li {
+  float: none;
+}
+
+.semester-tabs > li > a {
+  color: #ffffffc8;
+  border: 1px solid #ffffff40;
+  border-radius: 20px;
+  margin: 4px;
+  padding: 8px 18px;
+}
+
+.semester-tabs > li > a:hover,
+.semester-tabs > li > a:focus {
+  background: transparent;
+  color: #66ccff;
+  border-color: #66ccff;
+}
+
+.semester-tabs > li.active > a,
+.semester-tabs > li.active > a:hover,
+.semester-tabs > li.active > a:focus {
+  background: #8e90de;
+  color: #ffffff;
+  border-color: #8e90de;
+}
+
+.semester-arrow {
+  background: transparent;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+  color: #ffffff;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.semester-arrow:hover {
+  color: #66ccff;
+  border-color: #66ccff;
+}
+
+.current-badge {
+  font-size: 11px;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #66ccff;
+  color: #101010;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.semester-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/*---------------------------------------
+  E-Board, alumni and resource cards
+-----------------------------------------*/
+.eboard-card,
+.alumni-card {
+  margin-bottom: 30px;
+}
+
+.profile-placeholder {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #ffffff1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+  color: #ffffff60;
+}
+
+.alumni-heading {
+  margin-top: 60px;
+  margin-bottom: 30px;
+}
+
+.alumni-card .profile,
+.alumni-card .profile-placeholder {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin: 0 auto 10px;
+  font-size: 50px;
+}
+
+.alumni-card .alumni-role {
+  color: #66ccff;
+  margin-bottom: 4px;
+}
+
+.resource-links {
+  padding: 40px 0 60px;
+}
+
+.resource-card {
+  display: block;
+  padding: 30px 20px;
+  margin-bottom: 20px;
+  border: 1px solid #ffffff30;
+  border-radius: 12px;
+  color: #ffffffc8;
+  transition: all 0.3s ease-in-out;
+}
+
+.resource-card i {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.resource-card:hover,
+.resource-card:focus {
+  color: #66ccff;
+  border-color: #66ccff;
+  text-decoration: none;
+  transform: translateY(-4px);
+}
+
+.resource-card p {
+  color: #ffffffa0;
+}

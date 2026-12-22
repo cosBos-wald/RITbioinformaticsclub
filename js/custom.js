@@ -84,3 +84,15 @@ $(document).ready(function() {
 
   });
 
+
+
+/* Events: arrow buttons cycle through the semester tabs (wraps around at either end)
+    -----------------------------------------------*/
+$(function () {
+  $('.semester-arrow').on('click', function () {
+    var $tabs = $('.semester-tabs > li');
+    var current = $tabs.index($tabs.filter('.active'));
+    var next = (current + Number($(this).data('dir')) + $tabs.length) % $tabs.length;
+    $tabs.eq(next).find('a').tab('show');
+  });
+});

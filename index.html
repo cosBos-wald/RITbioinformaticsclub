@@ -198,77 +198,71 @@
 ============================== -->
 <section id="events">
 	<div class="wow fadeInUp container" data-wow-delay="0.9s">
-		<div class="row">
-			<div class="col-sm-6 col-md-6 info">
-				<h3>Past and Upcoming Meetings</h3>
-				<table class="table table-striped">
-					<thead>
-						<tr>
-							<th>Date</th>
-							<th>Event</th>
-						</tr>
-					</thead>
-					<tbody>
-						<tr>
-							<td>1/23/25</td>
-							<td>Welcome meeting + GitHub</td>
-						</tr>
-						<tr>
-							<td>2/6/25</td>
-							<td>Alumni Night</td>
-						</tr>
-						<tr>
-							<td>2/20/25</td>
-							<td>Command line crash course</td>
-						</tr>
-						<tr>
-							<td>2/27/25</td>
-							<td>Perl Workshop with Dr. Rodriguez</td>
-						</tr>
-						<tr>
-							<td>2/28/25</td>
-							<td>Club bonding: Bowling Night at 6:30PM</td>
-						</tr>
-						<tr>
-							<td>3/4/25</td>
-							<td>Website Making with LIQUID NITROGEN ICE CREAM</td>
-						</tr>
-						<tr>
-							<td>3/6/25</td>
-							<td>Cheminformatics with Dr. Craig</td>
-						</tr>
-						<tr>
-							<td>3/20/25</td>
-							<td>Thank you card night + TBD</td>
-						</tr>
-						<tr>
-							<td>4/3/25</td>
-							<td>Molecular Dynamics Workshop with Dr. Brini</td>
-						</tr>
-						<tr>
-							<td>4/17/25</td>
-							<td>Tentative: Meeting with ThermoFisher Bioinformatics Director</td>
-						</tr>
-						<tr>
-							<td>4/17/25</td>
-							<td>Pizza Night!</td>
-						</tr>
-						<tr>
-							<td>4/26/25</td>
-							<td>Imagine RIT: Check out our exhibit!</td>
-						</tr>
-					</tbody>
-				</table>
-				<p>We will also have club bonding events! Keep up to date on the Discord to join. 
-					Bowling is coming up soon!
-				</p>
-				<img src="images/bi1.jpg" alt="binary dna" style="width: 100%; height: 100%;">
-			</div>
-			<div class="col-sm-6 col-md-6 info">
-				<h3>General Meetings: Thursdays @ 7PM</h3>
-				<iframe style="margin-top: 30px;" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSeF3Rrn03-gp0Kc-lX0pllax4Lccx5XY5WX-JrNcXmLGhBU21LeGBXUgIrS1HkXOGxgeQ7nuxvckGj/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false" width="100%" height="600px"></iframe>
+		<div class="row text-center">
+			<div class="col-md-12">
+				<h2>Events</h2>
+				<p class="meeting-time">Club meetings: <strong>Fridays @ 3PM</strong></p>
 			</div>
 		</div>
+
+		<!-- Semester tabs: click a semester, or use the arrows to cycle through them -->
+		<div class="semester-carousel">
+			<button type="button" class="semester-arrow" data-dir="-1" aria-label="Previous semester"><i class="fa fa-chevron-left"></i></button>
+			<ul class="nav nav-pills semester-tabs" role="tablist">
+				<li><a href="#sem-spring-2025" data-toggle="tab" role="tab">Spring 2025</a></li>
+				<li><a href="#sem-fall-2025" data-toggle="tab" role="tab">Fall 2025</a></li>
+				<li><a href="#sem-spring-2026" data-toggle="tab" role="tab">Spring 2026</a></li>
+				<li><a href="#sem-fall-2026" data-toggle="tab" role="tab">Fall 2026</a></li>
+				<li class="active"><a href="#sem-spring-2027" data-toggle="tab" role="tab">Spring 2027 <span class="current-badge">Current</span></a></li>
+			</ul>
+			<button type="button" class="semester-arrow" data-dir="1" aria-label="Next semester"><i class="fa fa-chevron-right"></i></button>
+		</div>
+
+		<div class="tab-content semester-content">
+
+			<div class="tab-pane fade" id="sem-spring-2025" role="tabpanel">
+				<h3>Spring 2025</h3>
+				<table class="table table-striped">
+					<thead><tr><th>Date</th><th>Event</th></tr></thead>
+					<tbody>
+						<tr><td>1/23/25</td><td>Welcome meeting + GitHub</td></tr>
+						<tr><td>2/6/25</td><td>Alumni Night</td></tr>
+						<tr><td>2/20/25</td><td>Command line crash course</td></tr>
+						<tr><td>2/27/25</td><td>Perl Workshop with Dr. Rodriguez</td></tr>
+						<tr><td>2/28/25</td><td>Club bonding: Bowling Night</td></tr>
+						<tr><td>3/4/25</td><td>Website Making with LIQUID NITROGEN ICE CREAM</td></tr>
+						<tr><td>3/6/25</td><td>Cheminformatics with Dr. Craig</td></tr>
+						<tr><td>3/20/25</td><td>Thank you card night</td></tr>
+						<tr><td>4/3/25</td><td>Molecular Dynamics Workshop with Dr. Brini</td></tr>
+						<tr><td>4/17/25</td><td>Pizza Night!</td></tr>
+						<tr><td>4/26/25</td><td>Imagine RIT: Check out our exhibit!</td></tr>
+					</tbody>
+				</table>
+			</div>
+
+			<div class="tab-pane fade" id="sem-fall-2025" role="tabpanel">
+				<h3>Fall 2025</h3>
+				<p>Keep an eye out for meeting information through <a href="mailto:bioinformaticsclub@rit.edu">email</a>, <a href="https://www.instagram.com/ritbioinformatics_club/" target="_blank" rel="noopener">Instagram</a>, and <a href="https://discord.gg/UtfAhUTWpx" target="_blank" rel="noopener">Discord</a>.</p>
+			</div>
+
+			<div class="tab-pane fade" id="sem-spring-2026" role="tabpanel">
+				<h3>Spring 2026</h3>
+				<p>Keep an eye out for meeting information through <a href="mailto:bioinformaticsclub@rit.edu">email</a>, <a href="https://www.instagram.com/ritbioinformatics_club/" target="_blank" rel="noopener">Instagram</a>, and <a href="https://discord.gg/UtfAhUTWpx" target="_blank" rel="noopener">Discord</a>.</p>
+			</div>
+
+			<div class="tab-pane fade" id="sem-fall-2026" role="tabpanel">
+				<h3>Fall 2026</h3>
+				<p>Keep an eye out for meeting information through <a href="mailto:bioinformaticsclub@rit.edu">email</a>, <a href="https://www.instagram.com/ritbioinformatics_club/" target="_blank" rel="noopener">Instagram</a>, and <a href="https://discord.gg/UtfAhUTWpx" target="_blank" rel="noopener">Discord</a>.</p>
+			</div>
+
+			<div class="tab-pane fade in active" id="sem-spring-2027" role="tabpanel">
+				<h3>Spring 2027 <small class="current-badge">This semester</small></h3>
+				<p>We meet every <strong>Friday at 3PM</strong>. Everyone is welcome!</p>
+				<p>Join our <a href="https://discord.gg/UtfAhUTWpx" target="_blank" rel="noopener">Discord</a> for meeting topics and event announcements.</p>
+			</div>
+
+		</div>
+	</div>
 </section>
 
 <!-- =========================
@@ -279,18 +273,27 @@
 	<br>
 	<h1>Our Resources</h1>
 	<div class="wow fadeInUp container" data-wow-delay="0.9s">
-		<div class="row">
-			<div class="col-md-6 col-sm-6" id="resource-list">
-				
-				<li><a href="https://drive.google.com/drive/folders/1y2_9hh5vWQ69-ww4rAqrExVaChNVVNu-?usp=sharing" target="_blank">Spring Presentations</a></li>
-				<li><a href="https://rit.zoom.us/rec/share/uXr7606i0VQcxcr9i-wiz8xBbvkbUREp4NqD4h_dDD4dLlUH2MNvGYMFjELSEHiD.a93m4w7QRUASrDht?startTime=1738886005000" target="_blank">Alumni Night Zoom</a></li>
-				<li><a href="https://docs.google.com/document/d/1L1i4CQyk5ucBuwOb2ox2B2Abjm0yPetoKoNC_CzGBd4/edit?usp=sharing" target="_blank">Bioinformatics Professors</a></li>
-				<li><a href="https://people.rit.edu/gtfsbi/Symp/bioinformatics.htm" target="_blank">Co-op & Internship Opportunities (not updated regularly)</a></li>
-				<!-- <li><a href="https://example.com/resource5" target="_blank">Resource 5</a></li> -->
-
+		<div class="row resource-links">
+			<div class="col-md-4 col-sm-4">
+				<a href="https://drive.google.com/drive/folders/1sTdU9qt5C3dK-G_Jq06TId39iezCDM7k?usp=sharing" target="_blank" rel="noopener" class="resource-card">
+					<i class="fa-brands fa-google-drive"></i>
+					<h3>Members' Google Drive</h3>
+					<p>Meeting presentations, recordings, professor contacts, co-op &amp; internship info, and more.</p>
+				</a>
 			</div>
-			<div class="col-md-6 col-sm-6"></div>
-				<img style="margin-top: 50px; margin-bottom: 50px; height: 300px" src="images/rit.png" class="img-responsive" alt="Image of RIT campus">
+			<div class="col-md-4 col-sm-4">
+				<a href="https://discord.gg/UtfAhUTWpx" target="_blank" rel="noopener" class="resource-card">
+					<i class="fa-brands fa-discord"></i>
+					<h3>Discord</h3>
+					<p>Chat with members, get meeting reminders, and hear about events first.</p>
+				</a>
+			</div>
+			<div class="col-md-4 col-sm-4">
+				<a href="https://www.instagram.com/ritbioinformatics_club/" target="_blank" rel="noopener" class="resource-card">
+					<i class="fa-brands fa-instagram"></i>
+					<h3>Instagram</h3>
+					<p>@ritbioinformatics_club: photos and announcements from club events.</p>
+				</a>
 			</div>
 		</div>
 	</div>
@@ -310,19 +313,19 @@
         </div>
 		<br>
 		<br>
-        <!-- First row (3 people) -->
-        <div class="wow fadeInDown row justify-content-center" data-wow-delay="0.4s">
-            <div class="col-md-4 col-sm-6 text-center">
-                <img src="images/profile_pics/serena.png" class="img-responsive profile" alt="Person 1">
-                <h3>Serena Tuytschaevers</h3><h5>(she/her)</h5>
+        <!-- Current E-Board (4 people) -->
+        <div class="wow fadeInDown row" data-wow-delay="0.4s">
+            <div class="col-md-3 col-sm-6 text-center eboard-card">
+                <img src="images/profile_pics/sam.jpg" class="img-responsive profile" alt="Samuel Kopelev">
+                <h3>Samuel Kopelev</h3><h5>(he/him)</h5>
                 <h4>President</h4>
-                <p>Bioinformatics BS/MS</p>
-                <p><strong>Fun fact:</strong> I was adopted from China!</p>
-                <a href="https://www.linkedin.com/in/serena-tuytschaevers/" class="fa-brands fa-linkedin"></a>
-                <a href="mailto:sjt3532@g.rit.edu" class="fa fa-envelope"></a>
+                <p>Bioinformatics and Computational Biology</p>
+                <p><strong>Fun fact:</strong> I've been to 20+ countries!</p>
+                <a href="https://www.linkedin.com/in/samuelkopelev/" class="fa-brands fa-linkedin"></a>
+                <a href="mailto:slk1379@rit.edu" class="fa fa-envelope"></a>
             </div>
-            <div class="col-md-4 col-sm-6 text-center">
-                <img src="images/profile_pics/mayah.jpg" class="img-responsive profile" alt="Person 3">
+            <div class="col-md-3 col-sm-6 text-center eboard-card">
+                <img src="images/profile_pics/mayah.jpg" class="img-responsive profile" alt="Mayah Phillips">
                 <h3>Mayah Phillips</h3><h5>(she/her)</h5>
                 <h4>Vice President</h4>
                 <p>Bioinformatics BS | Mathematics Immersion</p>
@@ -330,65 +333,81 @@
                 <a href="https://www.linkedin.com/in/mayah-phillips-036a04271/" class="fa-brands fa-linkedin"></a>
                 <a href="mailto:map1474@g.rit.edu" class="fa fa-envelope"></a>
             </div>
-            <div class="col-md-4 col-sm-6 text-center">
-                <img src="images/profile_pics/sam.jpg" class="img-responsive profile" alt="Person 2">
-                <h3>Samuel Kopelev</h3><h5>(he/him)</h5>
-                <h4>Treasurer</h4>
-                <p>Bioinformatics BS | Applied Statistics Immersion</p>
-                <p><strong>Fun fact:</strong> I've been to 20+ countries!</p>
-                <a href="https://www.linkedin.com/in/samuelkopelev/" class="fa-brands fa-linkedin"></a>
-                <a href="mailto:slk1379@rit.edu" class="fa fa-envelope"></a>
-            </div>
-        </div>
-		<br>
-		<br>
-        <!-- Second row (3 people) -->
-        <div class="row justify-content-center mt-4">
-            <div class="col-md-4 col-sm-6 text-center">
-                <img src="images/profile_pics/nikhi.jpeg" class="img-responsive profile" alt="Person 4">
-                <h3>Nikhi Boggavarapu</h3><h5>she/her</h5>
-                <h4>Secretary</h4>
-                <p>Biotechnology BS | Bioinformatics BS | Psychology Immersion</p>
-                <p><strong>Fun fact:</strong>I have a black belt in karate!</p>
-                <a href="https://www.linkedin.com/in/nikhi-boggavarapu-7a549825b/" class="fa-brands fa-linkedin"></a>
-                <a href="mailto:nb6672@g.rit.edu" class="fa fa-envelope"></a>
-            </div>
-            <div class="col-md-4 col-sm-6 text-center">
-                <img src="images/profile_pics/lilly.jpg" class="img-responsive profile" alt="Person 5">
+            <div class="col-md-3 col-sm-6 text-center eboard-card">
+                <img src="images/profile_pics/lilly.jpg" class="img-responsive profile" alt="Lilly Rowland">
                 <h3>Lilly Rowland</h3><h5>(she/her)</h5>
                 <h4>Event Manager</h4>
-				<p>Bioinformatics BS/MS | Computer Science BS | Mathematics Minor</p>
+                <p>Bioinformatics BS/MS | Computer Science BS | Mathematics Minor</p>
                 <p><strong>Fun fact:</strong> I have over 200 pairs of novelty socks!</p>
-                
                 <a href="https://www.linkedin.com/in/lilly-rowland/" class="fa-brands fa-linkedin"></a>
                 <a href="mailto:lgr4641@rit.edu" class="fa fa-envelope"></a>
             </div>
-            <div class="col-md-4 col-sm-6 text-center">
-                <img src="images/profile_pics/diya.png" class="img-responsive profile" alt="Person 6">
-                <h3>Diya Mathai</h3><h5>she/her</h5>
-                <h4>Masters' Student Diplomat</h4>
-                <p>Bioinformatics BS/MS</p>
-                <p><strong>Fun fact:</strong>I have the same birthday Barbenheimer.</p>
-                <a href="https://www.linkedin.com/in/diya-mathai-07a339310/" class="fa-brands fa-linkedin"></a>
-                <a href="mailto:dtm3426@g.rit.edu" class="fa fa-envelope"></a>
+            <div class="col-md-3 col-sm-6 text-center eboard-card">
+                <!-- TODO: replace placeholder with images/profile_pics/<rebekah photo> -->
+                <div class="profile-placeholder"><i class="fa fa-user"></i></div>
+                <h3>Rebekah Eng</h3><h5>(she/her)</h5>
+                <h4>Outreach</h4>
+                <p>Bioinformatics and Computational Biology</p>
             </div>
         </div>
 		<br>
 		<br>
-        <!-- Last row (1 person centered) -->
-        <div class="row justify-content-center mt-4">
-            <div class="col-md-4 col-sm-6 text-center">
-                <img src="images/profile_pics/schulze.jpg" class="img-responsive profile" alt="Person 7">
+        <!-- Advisor (centered) -->
+        <div class="row">
+            <div class="col-md-4 col-md-offset-4 col-sm-6 col-sm-offset-3 text-center eboard-card">
+                <img src="images/profile_pics/schulze.jpg" class="img-responsive profile" alt="Stefan Schulze">
                 <h3>Stefan Schulze</h3><h5>(he/him)</h5>
                 <h4>Advisor</h4>
                 <p>Assistant Professor</p>
                 <a href="mailto:sxssbi1@rit.edu" class="fa fa-envelope"></a>
             </div>
-			
+        </div>
+		<br>
+
+        <!-- E-Board Alumni -->
+        <div class="row text-center alumni-heading">
+            <div class="col-md-12">
+                <h2>E-Board Alumni</h2>
+                <p>Thank you to the past E-Board members who helped build the club!</p>
+            </div>
+        </div>
+        <div class="row alumni-row">
+            <div class="col-md-3 col-sm-6 text-center alumni-card">
+                <img src="images/profile_pics/serena.png" class="img-responsive profile" alt="Serena Tuytschaevers">
+                <h4>Serena Tuytschaevers</h4>
+                <p class="alumni-role">Former President</p>
+                <p>Bioinformatics BS/MS</p>
+                <a href="https://www.linkedin.com/in/serena-tuytschaevers/" class="fa-brands fa-linkedin"></a>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center alumni-card">
+                <img src="images/profile_pics/nikhi.jpeg" class="img-responsive profile" alt="Nikhi Boggavarapu">
+                <h4>Nikhi Boggavarapu</h4>
+                <p class="alumni-role">Former Secretary</p>
+                <p>Biotechnology BS | Bioinformatics BS | Psychology Immersion</p>
+                <a href="https://www.linkedin.com/in/nikhi-boggavarapu-7a549825b/" class="fa-brands fa-linkedin"></a>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center alumni-card">
+                <img src="images/profile_pics/diya.png" class="img-responsive profile" alt="Diya Mathai">
+                <h4>Diya Mathai</h4>
+                <p class="alumni-role">Former Masters' Student Diplomat</p>
+                <p>Bioinformatics BS/MS</p>
+                <a href="https://www.linkedin.com/in/diya-mathai-07a339310/" class="fa-brands fa-linkedin"></a>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center alumni-card">
+                <!-- TODO: Nathan's last name, former role, major and photo -->
+                <div class="profile-placeholder"><i class="fa fa-user"></i></div>
+                <h4>Nathan</h4>
+                <p class="alumni-role">Former E-Board Member</p>
+            </div>
+            <div class="col-md-3 col-sm-6 text-center alumni-card">
+                <!-- TODO: Samantha's former role, major and photo -->
+                <div class="profile-placeholder"><i class="fa fa-user"></i></div>
+                <h4>Samantha Tran</h4>
+                <p class="alumni-role">Former E-Board Member</p>
+            </div>
         </div>
 		<br>
     </div>
-	
 </section>
 
 <!-- =========================
