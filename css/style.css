@@ -979,3 +979,9 @@ footer {
 .resource-card p {
   color: #ffffffa0;
 }
+
+.resource-card .login-note {
+  color: #66ccff;
+  font-size: 13px;
+  margin-top: -8px;
+}
