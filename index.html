@@ -401,11 +401,11 @@
 	<div class="wow fadeInDown container" data-wow-delay="0.4s">
 		<div class="row">
 			<div class="col-md-6 col-sm-6">
-				<!-- FormSubmit (formsubmit.co) emails each submission to the club address. No server needed. -->
-				<form id="contact-form" method="post" action="https://formsubmit.co/bioinformaticsclub@rit.edu">
-					<input type="hidden" name="_subject" value="New message from the Bioinformatics Club website">
-					<input type="hidden" name="_template" value="table">
-					<input type="hidden" name="_captcha" value="false">
+				<!-- Sent in the background by js/contact-form.js via Web3Forms to bioinformaticsclub@rit.edu.
+				     The action and hidden fields below are only a fallback for browsers with JavaScript turned off. -->
+				<form id="contact-form" method="post" action="https://api.web3forms.com/submit">
+					<input type="hidden" name="access_key" value="2fa3a8cd-92b5-4dcc-9342-fda845268a93">
+					<input type="hidden" name="subject" value="New message from the Bioinformatics Club website">
 					<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 					<div class="form-group">
 						<label for="name">Name:</label>
@@ -420,6 +420,7 @@
 						<textarea class="form-control" id="message" name="message" rows="5" required></textarea>
 					</div>
 					<button type="submit" class="btn btn-primary">Send</button>
+					<p id="form-status" role="status" aria-live="polite"></p>
 				</form>
 			</div>
 			<div class="col-md-6 col-sm-6">
@@ -467,6 +468,7 @@
 <script src="js/smoothscroll.js"></script>
 <script src="js/wow.min.js"></script>
 <script src="js/custom.js"></script>
+<script src="js/contact-form.js"></script>
 
 </body>
 </html>
