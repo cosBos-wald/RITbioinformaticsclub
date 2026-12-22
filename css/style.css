@@ -287,6 +287,37 @@ footer {
   letter-spacing: 2px;
 }
 
+/* large club logo, sitting just to the left of the "Bioinformatics Club" title */
+.custom-navbar .navbar-header {
+  position: relative;
+}
+
+.custom-navbar .navbar-big-logo {
+  position: absolute;
+  top: 0;
+  right: 100%;          /* puts the logo's right edge against the title's left edge */
+  margin-right: 15px;   /* gap between logo and title */
+  height: 225px;
+  width: auto;
+  transition: opacity 0.4s ease-in-out;
+}
+
+/* fade the logo out once the visitor scrolls down and the bar turns solid */
+.custom-navbar.top-nav-collapse .navbar-big-logo {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* screens too narrow to fit the logo left of the title: put it just below the title instead */
+@media (max-width: 1700px) {
+  .custom-navbar .navbar-big-logo {
+    top: 100%;
+    right: auto;
+    left: 15px;
+    margin-right: 0;
+  }
+}
+
 
 .profile{
   border-radius: 50%;

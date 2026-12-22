@@ -46,9 +46,9 @@
 				<span class="icon icon-bar"></span>
 			</button>
 			<a href="#" class="navbar-brand">
-				<img src="images/cd.png" alt="Logo" style="height: 30px; display: inline-block; vertical-align: middle;">
 				Bioinformatics Club
 			</a>
+			<img src="images/logo_black.png" class="navbar-big-logo hidden-xs" alt="Bioinformatics Club logo">
 		</div>
 
 		<div class="collapse navbar-collapse">
@@ -58,7 +58,8 @@
 				<li><a href="#about" class="smoothScroll">About</a></li>
 				<li><a href="#events" class="smoothScroll">Events</a></li>
 				<li><a href="#resources" class="smoothScroll">Resources</a></li>
-				<li><a href="#community" class="smoothScroll">Contact</a></li>
+				<li><a href="#eboard" class="smoothScroll">Eboard</a></li>
+				<li><a href="#contact" class="smoothScroll">Contact</a></li>
 			</ul>
 
 		</div>
@@ -396,11 +397,16 @@
 
 <section id="contact" class="parallax-section">
 	<br>
-	<h1>Reach out here</h1>
+	<h1>Reach Out to Us Below</h1>
 	<div class="wow fadeInDown container" data-wow-delay="0.4s">
 		<div class="row">
 			<div class="col-md-6 col-sm-6">
-				<form id="contact-form" method="post" action="send_email.php">
+				<!-- FormSubmit (formsubmit.co) emails each submission to the club address. No server needed. -->
+				<form id="contact-form" method="post" action="https://formsubmit.co/bioinformaticsclub@rit.edu">
+					<input type="hidden" name="_subject" value="New message from the Bioinformatics Club website">
+					<input type="hidden" name="_template" value="table">
+					<input type="hidden" name="_captcha" value="false">
+					<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
 					<div class="form-group">
 						<label for="name">Name:</label>
 						<input type="text" class="form-control" id="name" name="name" required>
